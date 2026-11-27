@@ -9,7 +9,7 @@
   <img src="preview.jpg" alt="Global distribution map of fungi associated with Phoenix dactylifera L." width="850">
 </p>
 
-> **🔗 Access the Interactive Dashboard:** [https://SEU-USUARIO.github.io/date-palm-fungi/](https://SEU-USUARIO.github.io/date-palm-fungi/)
+> **🔗 Access the Interactive Dashboard:** [https://gbps707.github.io/date-palm-fungi/](https://gbps707.github.io/date-palm-fungi/)
 
 ---
 
